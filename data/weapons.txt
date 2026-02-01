@@ -120,7 +120,6 @@ outfit "Fuel Laser"
 			"frame rate" 2
 		sound "laser"
 		"hit effect" "beam laser impact"
-		"submunition" "Fuel Laser Submunition"
 		"inaccuracy" 0.3
 		"velocity" 450
 		"cluster"
