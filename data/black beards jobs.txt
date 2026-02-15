@@ -87,7 +87,7 @@ mission "Bounty Black Beards (Big)"
 		fleet
 			names "pirate"
 			variant
-				"Bulkwark"
+				"Bulwark"
 		dialog phrase "generic hunted bounty eliminated dialog"
 	on visit
 		dialog phrase "generic bounty hunting on visit"

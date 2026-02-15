@@ -46,7 +46,7 @@ mission "Black Beards Backline"
 			cargo 10
 			names "pirate"
 			variant
-				"Bulkwark" 3
+				"Bulwark" 3
 				"Scrapper" 11
 				"Nighthawk" 3
 				"Cutthroat" 3
@@ -67,7 +67,7 @@ mission "Black Beards Main Fleet"
 			cargo 10
 			names "pirate"
 			variant
-				"Bulkwark" 4
+				"Bulwark" 4
 				"Valkyrie" 4
 				"Dagger" 8
 				"Mammoth" 2
@@ -91,7 +91,7 @@ mission "Black Beards Scouts 1"
 			variant
 				"Cutthroat" 2
 				"Scrapper" 4
-				"Bulkwark"
+				"Bulkark"
 
 mission "Black Beards Scouts 2"
 	invisible
@@ -448,6 +448,25 @@ mission "Ancient Travelers' Company 15"
 				"Saber" 3
 				"Monitor" 3
 
+mission "Ancient Travelers' Company 16"
+	invisible
+	landing
+	repeat
+	to offer
+		not "Ancient Travelers' Company 16: active"
+	to complete
+		never
+	npc save
+		government "Ancient Travelers"
+		personality uninterested
+		system Wezen
+		fleet
+			cargo 3
+			names "civilian"
+			variant
+				"Dromedary" 2
+				"Dagger" 4
+
 mission "Nuke Manta Guy"
 	invisible
 	landing
@@ -755,7 +774,7 @@ mission "Truthseekers In Orbona"
 				"Lance (Truthseekers)" 8
 				"Combat Drone (Truthseekers)" 4
 				"Surveillance Drone" 2
-				"Frigate (Truthseekers)"
+				"Frigate (Truthseekers)" 2
 				"Gunboat (Truthseekers)" 3
 				"Rainmaker (Truthseekers)"
 
@@ -861,6 +880,7 @@ mission "Assembly Fleet 1"
 	repeat
 	to offer
 		not "Assembly Fleet 1: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -881,6 +901,7 @@ mission "Assembly Fleet 2"
 	repeat
 	to offer
 		not "Assembly Fleet 1: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -902,6 +923,7 @@ mission "Assembly Fleet 3"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Fleet 3: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -923,6 +945,7 @@ mission "Assembly Fleet 4"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Fleet 4: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -945,6 +968,7 @@ mission "Assembly Fleet 5"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Fleet 5: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -966,6 +990,7 @@ mission "Assembly Backlines 1"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Backlines 1: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -987,6 +1012,7 @@ mission "Assembly Backlines 2"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Backlines 2: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -1008,6 +1034,7 @@ mission "Assembly Backlines 3"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Backlines 3: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -1028,6 +1055,7 @@ mission "Assembly Scouts 1"
 	repeat
 	to offer
 		not "Assembly Scouts 1: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -1047,6 +1075,7 @@ mission "Assembly Scouts 2"
 	repeat
 	to offer
 		not "Assembly Scouts 2: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -1066,6 +1095,7 @@ mission "Assembly Scouts 3"
 	repeat
 	to offer
 		not "Assembly Scouts 3: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -1087,6 +1117,7 @@ mission "Assembly Scouts 4"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Scouts 4: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -1108,6 +1139,7 @@ mission "Assembly Scouts 5"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Scouts 5: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -1128,6 +1160,7 @@ mission "Assembly Scouts 6"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Scouts 6: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -1149,6 +1182,7 @@ mission "Assembly Scouts 7"
 	to offer
 		has "event: Haven Arsenal 2"
 		not "Assembly Scouts 7: active"
+		random < 15
 	to complete
 		never
 	npc save
@@ -1162,3 +1196,56 @@ mission "Assembly Scouts 7"
 			variant
 				"Enforcer (assembly)" 3
 				"Jackal (assembly)"
+
+mission "Assembly Defense Fleet"
+	invisible
+	landing
+	repeat
+	to offer
+		has "event: Haven Arsenal 2"
+		not "Assembly Defense Fleet: active"
+		random < 5
+	to complete
+		never
+	npc save
+		government "The Assembly"
+		personality staying secretive plunders harvests
+		system Citadelle
+		fleet
+			outfitters "P shields"
+			cargo 6
+			names "pirate"
+			variant
+				"Goliath"
+				"Behemoth (Blaster Gatling)"
+				"Firebird (Blaster Gatling)"
+				"Marauder Leviathan (Engines)"
+				"Dromedary"
+				"Dagger (Fuel Laser)" 2
+
+mission "Assembly Avengers"
+	invisible
+	landing
+	repeat
+	to offer
+		has "Assembly Defense Fleet: active"
+		not "Assembly Avengers: active"
+		random < 2
+		"reputation: The Assembly" < -1
+	to complete
+		never
+	npc save
+		government "The Assembly"
+		personality secretive plunders harvests
+		system Citadelle
+		fleet
+			outfitters "P shields"
+			cargo 0
+			names "pirate"
+			variant
+				"Enforcer (assembly)" 3
+				"Saber (assembly)" 2
+			variant
+				"Jackal (assembly)" 8
+			variant
+				"Leviathan (Blaster Gatling)"

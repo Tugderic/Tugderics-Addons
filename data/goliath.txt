@@ -1,0 +1,70 @@
+# Copyright (c) 2014 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+ship "Goliath"
+	sprite "ship/goliath"
+	thumbnail "thumbnail/goliath"
+	attributes
+		category "Heavy Warship"
+		"cost" 13600000
+		"shields" 18800
+		"hull" 7800
+		"required crew" 75
+		"bunks" 112
+		"mass" 1950
+		"drag" 15.1
+		"heat dissipation" .3
+		"fuel capacity" 600
+		"cargo space" 80
+		"outfit space" 815
+		"weapon capacity" 300
+		"engine capacity" 180
+		weapon
+			"blast radius" 95
+			"shield damage" 1100
+			"hull damage" 650
+			"hit force" 1800
+	outfits
+		`"Bufaer" Atomic Steering`
+		`"Bufaer" Atomic Thruster`
+		"Blaster Gatling" 6
+		"Chameleon Anti-Missile" 2
+		"Cooling Ducts"
+		"Hyperdrive"
+		"LP288a Battery Pack"
+		"Liquid Helium Cooler"
+		"Ogre Reactor"
+		"P94-YV Shield Generator"
+		"Quad Blaster Turret" 2
+		"S-270 Regenerator"
+		"S-970 Regenerator"
+		"Laser Rifle" 75
+		"Nerve Gas" 30
+		
+	gun    -42    -40.5 "Blaster Gatling"
+	gun     42    -40.5 "Blaster Gatling"
+	gun    -55    -27.0 "Blaster Gatling"
+	gun     55    -27.0 "Blaster Gatling"
+	gun    -67    -14.0 "Blaster Gatling"
+	gun     67    -14.0 "Blaster Gatling"
+	turret -28     9.5 "Quad Blaster Turret"
+	turret  28     9.5 "Quad Blaster Turret"
+	turret -43    61.5 "Chameleon Anti-Missile"
+	turret  43    61.5 "Chameleon Anti-Missile"
+	engine -18    138.0
+	engine  18    138.0
+	engine  0    138.0
+	bay Fighter 0 0
+	explode "tiny explosion" 18
+	explode "small explosion" 42
+	explode "medium explosion" 30
+	explode "large explosion" 12
+	"final explode" "final explosion large"
+	description "A Goliath is essencially an over customized Leviathan build by a strong pirate warlord."

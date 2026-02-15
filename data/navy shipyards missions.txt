@@ -9,8 +9,7 @@
 # PARTICULAR PURPOSE.  See the GNU General Public License for more details.
 
 shipyard "Pike Shipyard"
-	"Blaster Gatling"
-	"Gremlin Core"
+	"Pike"
 
 
 

@@ -11,8 +11,8 @@
 event "Energy Cannon On Sale"
 	outfitter "Lovelace Advanced"
 		"(TA) Energy Cannon"
-	outfitter "Lovelace Advanced"
 		"(TA) Energy Cannon Turret"
+		"(TA) Twin Energy Cannon"
 	fleet "Large Northern Merchants"
 		add variant 5
 			"Freighter" 2
@@ -27,10 +27,25 @@ event "Energy Cannon On Sale"
 		add variant 3
 			"Firebird (Energy Cannon)"
 		add variant 2
+			"Firebird (Twin Energy Cannon)"
+		add variant 2
 			"Leviathan (Energy Cannon)"
 		add variant 1
 			"Firebird (Energy Cannon)"
 			"Leviathan (Energy Cannon)"
+		add variant 1
+			"Monitor (Energy Cannon)" 2
+	fleet "Small Republic"
+		add variant 2
+			"Gunboat (Energy Cannon)" 2
+	fleet "Large Republic"
+		add variant 3
+			"Rainmaker" 2
+			"Gunboat (Energy Cannon)" 2
+		add variant 2
+			"Cruiser" 1
+			"Combat Drone" 4
+			"Gunboat (Energy Cannon)" 2
 
 mission "Pirate Freighter Escort"
 	autosave

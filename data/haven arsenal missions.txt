@@ -276,7 +276,7 @@ mission "Northern Pirate Warlord Bounty"
 	repeat
 	to offer
 		"combat rating" > 520
-		random < 6
+		random < 7
 		has "event: Haven Arsenal 2"
 	source
 		not government Pirate
@@ -307,6 +307,10 @@ mission "Northern Pirate Warlord Bounty"
 				"Carrier (Pirate Warlord)"
 				"Dagger (Pirate Warlord)" 8
 				"Mining Drone (Pirate Warlord)" 6
+			variant
+				"Goliath"
+				"Dagger (Pirate Warlord)"
+				"Firebird (Blaster Gatling)"
 		log phrase "generic hunted bounty eliminated dialog"
 	on visit
 		dialog phrase "generic bounty hunting on visit"

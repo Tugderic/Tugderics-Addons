@@ -560,3 +560,117 @@ ship "Enforcer" "Enforcer (assembly)"
 		"Water Coolant System"
 		"X2200 Ion Steering"
 		"X2700 Ion Thruster"
+
+ship "Modified Dromedary" "Dromedary"
+	plural "Dromedaries"
+	sprite "ship/modified dromedary"
+	thumbnail "thumbnail/modified dromedary"
+	attributes
+		category "Utility"
+		"cost" 27600000
+		"shields" 15100
+		"hull" 9600
+		"required crew" 95
+		"bunks" 300
+		"mass" 2366
+		"drag" 28.7
+		"heat dissipation" .22
+		"fuel capacity" 900
+		"cargo space" 550
+		"outfit space" 740
+		"weapon capacity" 270
+		"engine capacity" 195
+		weapon
+			"blast radius" 260
+			"shield damage" 2600
+			"hull damage" 1300
+			"hit force" 3900
+	outfits
+		"D94-YV Shield Generator"
+		"Fusion Reactor"
+		"Heavy Anti-Missile Turret" 3
+		"Heavy Laser Turret" 2
+		Hyperdrive
+		"LP288a Battery Pack"
+		"Liquid Helium Cooler"
+		"Orca Plasma Steering"
+		"Orca Plasma Thruster"
+		"Sidewinder Missile" 136
+		"Sidewinder Missile Launcher" 2
+		"Sidewinder Missile Rack" 2
+		Torpedo 60
+		"Torpedo Launcher" 2
+
+	engine 32.5 207
+	engine 3 207
+	engine -27.5 207
+	gun 65 -111 "Torpedo Launcher"
+		angle 40
+	gun -72 -97.5 "Torpedo Launcher"
+		angle 320
+	gun -66.5 61 "Sidewinder Missile Launcher"
+		angle 270
+	gun 78 64 "Sidewinder Missile Launcher"
+		angle 90
+	turret 10 -136.5 "Heavy Anti-Missile Turret"
+	turret -21.5 -57.5 "Heavy Laser Turret"
+	turret 51 101 "Heavy Anti-Missile Turret"
+	turret -63.5 120 "Heavy Anti-Missile Turret"
+	turret 52.5 143 "Heavy Laser Turret"
+	bay "Fighter" -51 -54 under
+		"launch effect" "human internal"
+	bay "Fighter" 47 -40 under
+		"launch effect" "human internal"
+	leak "leak" 30 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "small explosion" 25
+	explode "medium explosion" 35
+	explode "large explosion" 45
+	explode "huge explosion" 30
+	"final explode" "final explosion large"
+	description `The Tycho Crater Cooperative's Dromedary was one of the foremost colonization ships during the early era before piracy became rampant and triggered the necessity for city-ships to be more combat-oriented. These ships incorporate extensive hydroponics, large construction equipment installations, and hundreds of densely packed "dream cells" built to transport people in bulk.`
+
+ship "Gunboat" "Gunboat (Energy Cannon)"
+	outfits
+		"(TA) Twin Energy Cannon" 2
+		"Anti-Missile Turret"
+		Brig
+		"Cargo Scanner"
+		"Cooling Ducts"
+		"D14-RN Shield Generator"
+		Hyperdrive
+		"LP072a Battery Pack"
+		"Outfit Scanner"
+		"RT-I Radiothermal"
+		"Tactical Scanner"
+		"X2200 Ion Steering"
+		"X3700 Ion Thruster"
+
+ship "Monitor" "Monitor (Energy Cannon)"
+	outfits
+		"(TA) Quadruple Energy Cannon"
+		"Anti-Missile Turret"
+		"Blaster Turret" 2
+		"D23-QP Shield Generator"
+		"Dwarf Core"
+		"Fragmentation Grenades" 4
+		Hyperdrive
+		"KP-6 Photovoltaic Array" 3
+		"LP036a Battery Pack"
+		"Laser Rifle" 6
+		Supercapacitor
+		"X3200 Ion Steering"
+		"X3700 Ion Thruster"
+
+ship "Firebird" "Firebird (Twin Energy Cannon)"
+	outfits
+		"(TA) Twin Energy Cannon" 4
+		"D41-HY Shield Generator"
+		Hyperdrive
+		"LP144a Battery Pack"
+		"Laser Rifle" 3
+		"RT-I Radiothermal"
+		"X3200 Ion Steering"
+		"X3700 Ion Thruster"
+		"nGVF-AA Fuel Cell"
