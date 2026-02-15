@@ -1,0 +1,141 @@
+# Copyright (c) 2014 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+outfit "Systems Core (Overheated)"
+	plural "Systems Cores (Overheated)"
+	category "Systems"
+	cost 12025000
+	thumbnail "outfit/overheated large systems core"
+	"mass" 91
+	"outfit space" -91
+	"energy capacity" 12400
+	"shield generation" 8.0
+	"shield energy" 8.8
+	"hull repair rate" 1.4
+	"hull energy" 0.8
+	"hull heat" 1.2
+	"heat generation" 12
+	description `This systems core runs way hotter than it should.`
+
+
+outfit "Pulsar Cell"
+	category "Power"
+	licenses
+		Remnant
+	cost 4384000
+	thumbnail "outfit/pulsar cell"
+	"mass" 220
+	"outfit space" -220
+	"energy generation" 33.7
+	"heat generation" 45.2
+	"ion resistance" 0.27
+	"scramble resistance" 0.27
+	description "This enormous cell is capable of providing enough energy for any remnant ship capable of fitting it."
+	description "	The ion resistance on all Remnant generators not only allows them to bounce back from ion storms more quickly, but also gives their ships a window of time when an ion storm starts where they are not affected, giving them a chance to escape before becoming debilitated by the storm."
+
+outfit "Gremlin Core"
+	category "Power"
+	cost 800000
+	thumbnail "outfit/gremlin core"
+	"mass" 28
+	"outfit space" -28
+	"energy generation" 3.7
+	"heat generation" 12.5
+	description "The Gremlin core is a modified version of the dwarf core, modified by pirates, making it way smaller but less heat efficient."
+
+outfit "Troll Reactor"
+	category "Power"
+	cost 7400000
+	thumbnail "outfit/troll reactor"
+	"mass" 110
+	"outfit space" -110
+	"energy generation" 20.8
+	"heat generation" 48
+	description "Pirates created the Troll Reactor as a way to outmatch heavy merchant warship, while a little bigger and less heat efficient, it can be a good alternative to the fusion reactor for power-hungry warships."
+
+outfit "Ogre Reactor"
+	category "Power"
+	cost 15000000
+	thumbnail "outfit/ogre reactor"
+	"mass" 150
+	"outfit space" -150
+	"energy generation" 28.6
+	"heat generation" 68
+	description "a reactor made by pirates warlords for their biggest ships, it produces an absurd amount of energy."
+
+outfit "P14-RN Shield Generator"
+	category "Systems"
+	series "Shields"
+	index 01010
+	cost 40000
+	thumbnail "outfit/tiny pirate shield"
+	"mass" 15
+	"outfit space" -17
+	"shield delay" 390
+	"delayed shield generation" .6
+	"energy consumption" .2
+	"ion resistance" .05
+	description "These shield generators are much faster than the classic ones, can't generate shield during a fight."
+
+outfit "P23-QP Shield Generator"
+	category "Systems"
+	series "Shields"
+	index 01020
+	cost 70000
+	thumbnail "outfit/small pirate shield"
+	"mass" 22
+	"outfit space" -24
+	"shield delay" 390
+	"delayed shield generation" .96
+	"energy consumption" .32
+	"ion resistance" .08
+	description "These shield generators are much faster than the classic ones, can't generate shield during a fight."
+
+outfit "P41-HY Shield Generator"
+	category "Systems"
+	series "Shields"
+	index 01030
+	cost 130000
+	thumbnail "outfit/medium pirate shield"
+	"mass" 30
+	"outfit space" -33
+	"shield delay" 300
+	"delayed shield generation" 1.53
+	"energy consumption" .51
+	"ion resistance" .14
+	description "These shield generators are much faster than the classic ones, can't generate shield during a fight."
+
+outfit "P67-TM Shield Generator"
+	category "Systems"
+	series "Shields"
+	index 01040
+	cost 240000
+	thumbnail "outfit/large pirate shield"
+	"mass" 45
+	"outfit space" -50
+	"shield delay" 300
+	"delayed shield generation" 2.46
+	"energy consumption" .82
+	"ion resistance" .22
+	description "These shield generators are much faster than the classic ones, can't generate shield during a fight."
+
+outfit "P94-YV Shield Generator"
+	category "Systems"
+	series "Shields"
+	index 01050
+	cost 400000
+	thumbnail "outfit/huge pirate shield"
+	"mass" 60
+	"outfit space" -66
+	"shield delay" 300
+	"delayed shield generation" 3.93
+	"energy consumption" 1.31
+	"ion resistance" .35
+	description "These shield generators are much faster than the classic ones, can't generate shield during a fight."

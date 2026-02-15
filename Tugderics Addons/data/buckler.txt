@@ -1,0 +1,55 @@
+# Copyright (c) 2014 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+ship "Buckler"
+	sprite "ship/buckler"
+	thumbnail "thumbnail/buckler"
+	attributes
+		category "Fighter"
+		"cost" 204000
+		"shields" 2700
+		"hull" 900
+		"required crew" 1
+		"bunks" 2
+		"mass" 110
+		"drag" 90
+		"heat dissipation" .86
+		"outfit space" 180
+		"weapon capacity" 80
+		"engine capacity" 0
+		"defense post infrastructure" 5
+		"afterburner thrust" 20
+		"afterburner heat" 80.0
+		"turn" 200
+		"turning energy" .3
+		"turning heat" .6
+		"thrust" 0.1
+		"thrusting energy" .1
+		"thrusting heat" .1
+		weapon
+			"blast radius" 15
+			"shield damage" 125
+			"hull damage" 75
+			"hit force" 210
+	outfits
+		"D41-HY Shield Generator"
+		"Defense Post Particle Cannon"
+		"Defense Post Blaster Turret"
+		"LP036a Battery Pack"
+		"Water Coolant System"
+		"nGVF-CC Fuel Cell"	
+	gun      0 -34
+	turret   0  -6
+	engine   0  34
+	leak "flame" 60 80
+	explode "tiny explosion" 15
+	explode "small explosion" 5
+	"final explode" "final explosion small"
+	description "The buckler was designed as a static defense point."

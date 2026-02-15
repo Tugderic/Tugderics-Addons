@@ -1,0 +1,79 @@
+# Copyright (c) 2014 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+event "Energy Cannon On Sale"
+	outfitter "Lovelace Advanced"
+		"(TA) Energy Cannon"
+		"(TA) Energy Cannon Turret"
+		"(TA) Twin Energy Cannon"
+	fleet "Large Northern Merchants"
+		add variant 5
+			"Freighter" 2
+			"Firebird (Energy Cannon)"
+		add variant 1
+			"Bulk Freighter"
+			"Firebird (Energy Cannon)"
+		add variant 1
+			"Star Queen"
+			"Leviathan (Energy Cannon)"
+	fleet "Large Northern Pirates"
+		add variant 3
+			"Firebird (Energy Cannon)"
+		add variant 2
+			"Firebird (Twin Energy Cannon)"
+		add variant 2
+			"Leviathan (Energy Cannon)"
+		add variant 1
+			"Firebird (Energy Cannon)"
+			"Leviathan (Energy Cannon)"
+		add variant 1
+			"Monitor (Energy Cannon)" 2
+	fleet "Small Republic"
+		add variant 2
+			"Gunboat (Energy Cannon)" 2
+	fleet "Large Republic"
+		add variant 3
+			"Rainmaker" 2
+			"Gunboat (Energy Cannon)" 2
+		add variant 2
+			"Cruiser" 1
+			"Combat Drone" 4
+			"Gunboat (Energy Cannon)" 2
+
+mission "Pirate Freighter Escort"
+	autosave
+	name "Pirate freighter escort"
+	description "Escort a freighter who is carrying modified blasters safely to Prime."
+	source
+		government "Pirate"
+	destination "Prime"
+	to offer
+		"combat rating" > 30
+		random < 20
+	on offer
+		conversation
+			`a merchant captain is searching for escort to Prime, in the Betelgeuse system, you have no idea what they are doing on a pirate world. From what you understand, they are transporting Modified blasters, they'll pay 100,000 credits`
+			choice
+				`	(Volunteer.)`
+				`	(Go find some other work to do.)`
+					defer
+			
+			`	"thank you" says the captain.`
+				accept
+	npc accompany save
+		government "Merchant"
+		personality escort timid
+		ship Freighter "Blonde Mermaid"
+	on visit
+		dialog `You have reached <planet>, but you left the Blonde Mermaid behind ! Better depart and wait for them to arrive in this star system.`
+	on complete
+		payment 100000
+		dialog `you land on Prime and the merchant captain pays you 100,000 credits. "Thank you captain, with these blasters, we will make a new weapon."`
+		event "Energy Cannon On Sale" 60

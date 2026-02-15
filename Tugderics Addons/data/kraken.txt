@@ -1,0 +1,94 @@
+# Copyright (c) 2014 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+ship "Kraken"
+	sprite "ship/kraken"
+	thumbnail "thumbnail/kraken"
+	attributes
+		category "Heavy Warship"
+		"cost" 29000000
+		"shields" 38000
+		"hull" 17100
+		"required crew" 184
+		"bunks" 270
+		"mass" 3400
+		"drag" 18.7
+		"heat dissipation" .3
+		"fuel capacity" 1200
+		"cargo space" 180
+		"outfit space" 1240
+		"weapon capacity" 465
+		"engine capacity" 260
+		"self destruct" .30
+		weapon
+			"blast radius" 190
+			"shield damage" 3400
+			"hull damage" 1400
+			"hit force" 3200
+	outfits
+		`"Biroo" Atomic Steering`
+		`"Biroo" Atomic Thruster`
+		`"Bufaer" Atomic Steering`
+		`"Bufaer" Atomic Thruster`
+		"Bullfrog Anti-Missile" 2
+		"Cargo Scanner"
+		"Digger Mining Beam" 2
+		"Electron Beam" 4
+		"Fragmentation Grenades" 35
+		"Hai Diamond Regenerator"
+		"Heavy Anti-Missile Turret" 2
+		Hyperdrive
+		"LP576a Battery Pack"
+		"Laser Rifle" 110
+		"Liquid Helium Cooler"
+		"Nerve Gas" 35
+		"Ogre Reactor"
+		"Outfit Scanner"
+		"P94-YV Shield Generator"
+		"Plasma Turret" 2
+		"S-270 Regenerator"
+		"S-970 Regenerator" 2
+		"Security Station"
+		"Tactical Scanner"
+		"Typhoon Launcher" 4
+		"Typhoon Storage Tube" 2
+		"Typhoon Torpedo" 150
+
+	gun -13.5 -129 "Electron Beam"
+	gun 13.5 -129 "Electron Beam"
+	gun -22 -105 "Digger Mining Beam"
+	gun 21 -106 "Electron Beam"
+	gun -22 -28 "Electron Beam"
+	gun 21 -30.5 "Digger Mining Beam"
+	gun -43 -27 "Typhoon Launcher"
+	gun 41 -27 "Typhoon Launcher"
+	gun -54.5 -14 "Typhoon Launcher"
+	gun 54.5 -14 "Typhoon Launcher"
+	turret 0 -38 "Heavy Anti-Missile Turret"
+	turret 0 -4 "Heavy Anti-Missile Turret"
+	turret -17 23 "Plasma Turret"
+	turret 15 23 "Plasma Turret"
+	turret -31 62 "Bullfrog Anti-Missile"
+	turret 30 65 "Bullfrog Anti-Missile"
+	engine -63.5 147
+	engine -25.5 147
+	engine 24.5 147
+	engine 61 147
+	bay Fighter 0 0
+	bay Fighter 10 0
+	bay Fighter -10 0
+	bay Fighter 0 10
+	bay Fighter 0 -10
+	explode "tiny explosion" 12
+	explode "small explosion" 48
+	explode "medium explosion" 48
+	explode "large explosion" 32
+	"final explode" "final explosion large"
+	description "Multiple ships were melted together, creating this monstruosity."
