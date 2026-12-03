@@ -1,13 +1,3 @@
-# Copyright (c) 2014 by Michael Zahniser
-#
-# Endless Sky is free software: you can redistribute it and/or modify it under the
-# terms of the GNU General Public License as published by the Free Software
-# Foundation, either version 3 of the License, or (at your option) any later version.
-#
-# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
-# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
 outfitter "Haven Arsenal Basics"
 	"Blaster Gatling"
 	"Gremlin Core"
@@ -245,7 +235,7 @@ mission "Haven Bounty"
 			names "pirate"
 			variant
 				"Leviathan (Blaster Gatling)"
-		log phrase "generic hunted bounty eliminated dialog"
+		dialog phrase "generic hunted bounty eliminated dialog"
 	on visit
 		dialog phrase "generic bounty hunting on visit"
 	on complete
@@ -311,12 +301,17 @@ mission "Northern Pirate Warlord Bounty"
 				"Goliath"
 				"Dagger (Pirate Warlord)"
 				"Firebird (Blaster Gatling)"
-		log phrase "generic hunted bounty eliminated dialog"
+			variant
+				"Goliath"
+				"Aerie (Fuel Laser)"
+				"Dagger (Pirate Warlord)" 3
+		dialog phrase "generic hunted bounty eliminated dialog"
 	on visit
 		dialog phrase "generic bounty hunting on visit"
 	on complete
 		payment 600000
 		dialog phrase "generic bounty hunting payment dialog"
+		"Hunted Northern Pirate Warlords" ++
 
 mission "Northern Pirate Warlord Bounty (Dreadnought)"
 	name "Northern pirate warlord bounty"
@@ -343,10 +338,10 @@ mission "Northern Pirate Warlord Bounty (Dreadnought)"
 			names "pirate"
 			variant
 				"Dreadnought (Pirate Warlord)"
-		log phrase "generic hunted bounty eliminated dialog"
+		dialog phrase "generic hunted bounty eliminated dialog"
 	on visit
 		dialog phrase "generic bounty hunting on visit"
 	on complete
 		payment 600000
 		dialog phrase "generic bounty hunting payment dialog"
-
+		"Hunted Northern Pirate Warlords" ++

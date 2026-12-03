@@ -1,13 +1,3 @@
-# Copyright (c) 2014 by Michael Zahniser
-#
-# Endless Sky is free software: you can redistribute it and/or modify it under the
-# terms of the GNU General Public License as published by the Free Software
-# Foundation, either version 3 of the License, or (at your option) any later version.
-#
-# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
-# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
 ship "Goliath"
 	sprite "ship/goliath"
 	thumbnail "thumbnail/goliath"
@@ -67,4 +57,4 @@ ship "Goliath"
 	explode "medium explosion" 30
 	explode "large explosion" 12
 	"final explode" "final explosion large"
-	description "A Goliath is essencially an over customized Leviathan build by a strong pirate warlord."
+	description "A Goliath is essencially an over-customized Leviathan built by a strong pirate warlord."

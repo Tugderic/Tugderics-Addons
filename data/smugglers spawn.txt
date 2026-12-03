@@ -68,18 +68,6 @@ system Han
 system Lesath
 	add fleet "Small Smugglers" 4000
 	add fleet "Large Smugglers" 6000
-system 
-	add fleet "Small Smugglers" 2400
-	add fleet "Large Smugglers" 3600
-system 
-	add fleet "Small Smugglers" 2400
-	add fleet "Large Smugglers" 3600
-system 
-	add fleet "Small Smugglers" 2400
-	add fleet "Large Smugglers" 3600
-system 
-	add fleet "Small Smugglers" 2400
-	add fleet "Large Smugglers" 3600
 system Lurata
 	add fleet "Small Smugglers" 4000
 	add fleet "Large Smugglers" 6000

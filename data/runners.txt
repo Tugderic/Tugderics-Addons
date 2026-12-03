@@ -1,13 +1,3 @@
-# Copyright (c) 2014 by Michael Zahniser
-#
-# Endless Sky is free software: you can redistribute it and/or modify it under the
-# terms of the GNU General Public License as published by the Free Software
-# Foundation, either version 3 of the License, or (at your option) any later version.
-#
-# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
-# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
 ship "Runner"
 	sprite "ship/runner i"
 	thumbnail "thumbnail/runner i"
@@ -307,3 +297,64 @@ ship "Runner III" "Runner III (Gatling)"
 		"S3 Thermionic"
 		"Small Radar Jammer"
 		"Volcano Afterburner"
+
+
+ship "Runner V"
+	sprite "ship/runner v"
+	thumbnail "thumbnail/runner v"
+	attributes
+		category "Heavy Freighter"
+		"cost" 8420000
+		"shields" 4600
+		"hull" 10800
+		"required crew" 4
+		"bunks" 10
+		"mass" 1090
+		"drag" 20.3
+		"heat dissipation" .43
+		"fuel capacity" 400
+		"cargo space" 550
+		"outfit space" 380
+		"weapon capacity" 160
+		"engine capacity" 100
+		"scan interference" .9
+		weapon
+			"blast radius" 200
+			"shield damage" 1500
+			"hull damage" 700
+			"hit force" 1600
+	outfits
+		"Capybara Reverse Thruster"
+		"D23-QP Shield Generator"
+		"Greyhound Plasma Thruster"
+		"Heavy Anti-Missile Turret" 2
+		Hyperdrive
+		"Impala Plasma Steering"
+		"Interference Plating"
+		"LP072a Battery Pack"
+		"Laser Rifle" 4
+		"Meteor Missile" 90
+		"Meteor Missile Box" 2
+		"Meteor Missile Launcher" 2
+		"Quad Blaster Turret" 2
+		"S3 Thermionic"
+		"Small Radar Jammer"
+		"Volcano Afterburner"
+
+	engine -45 270
+	engine 45 270
+	gun -14.5 -240.5
+	gun 14.5 -240.5
+	turret -21.5 -197.5 "Quad Blaster Turret"
+	turret 21.5 -197.5 "Heavy Anti-Missile Turret"
+	turret -18.5 225 "Heavy Anti-Missile Turret"
+	turret 18.5 255 "Quad Blaster Turret"
+	leak "leak" 50 50
+	leak "flame" 40 80
+	leak "big leak" 80 30
+	explode "small explosion" 10
+	explode "medium explosion" 35
+	explode "large explosion" 25
+	explode "huge explosion" 10
+	"final explode" "final explosion large"
+	description "long boi."

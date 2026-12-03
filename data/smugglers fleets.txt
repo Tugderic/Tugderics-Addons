@@ -1,10 +1,3 @@
-# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
-# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-# PARTICULAR PURPOSE. See the GNU General Public License for more details.
-#
-# You should have received a copy of the GNU General Public License along with
-# this program. If not, see <https://www.gnu.org/licenses/>.
-
 outfitter "Smuggled Stuff"
 	"Nerve Gas"
 	"Fragmentation Grenades"
@@ -60,7 +53,7 @@ fleet "Large Smugglers"
 	government "Smuggler"
 	names "pirate"
 	cargo 4
-	commidities "Illegal Substances" "Illegal Cargo" "Highly Illegal Substances" "Highly Illegal Cargo"
+	commodities "Illegal Substances" "Illegal Cargo" "Highly Illegal Substances" "Highly Illegal Cargo"
 	outfitters "Smuggled Stuff"
 	personality
 		confusion 25
@@ -102,3 +95,5 @@ fleet "Large Smugglers"
 		"Berserker"
 	variant 2
 		"Hogshead"
+	variant 1
+		"Runner V"

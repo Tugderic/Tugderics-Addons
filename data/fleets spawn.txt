@@ -1,20 +1,10 @@
-# Copyright (c) 2014 by Michael Zahniser
-#
-# Endless Sky is free software: you can redistribute it and/or modify it under the
-# terms of the GNU General Public License as published by the Free Software
-# Foundation, either version 3 of the License, or (at your option) any later version.
-#
-# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
-# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
-
 mission "Black Beards Valkyries Cohort"
 	invisible
 	landing
 	repeat
 	to offer
 		not "Black Beards Valkyries Cohort: active"
+		random < 5
 	to complete
 		never
 	npc save
@@ -36,6 +26,7 @@ mission "Black Beards Backline"
 	repeat
 	to offer
 		not "Black Beards Backline: active"
+		random < 5
 	to complete
 		never
 	npc save
@@ -57,6 +48,7 @@ mission "Black Beards Main Fleet"
 	repeat
 	to offer
 		not "Black Beards Main Fleet: active"
+		random < 5
 	to complete
 		never
 	npc save
@@ -79,6 +71,7 @@ mission "Black Beards Scouts 1"
 	repeat
 	to offer
 		not "Black Beards Scouts 1: active"
+		random < 10
 	to complete
 		never
 	npc save
@@ -91,7 +84,7 @@ mission "Black Beards Scouts 1"
 			variant
 				"Cutthroat" 2
 				"Scrapper" 4
-				"Bulkark"
+				"Bulwark"
 
 mission "Black Beards Scouts 2"
 	invisible
@@ -99,6 +92,7 @@ mission "Black Beards Scouts 2"
 	repeat
 	to offer
 		not "Black Beards Scouts 2: active"
+		random < 10
 	to complete
 		never
 	npc save
@@ -118,7 +112,8 @@ mission "Black Beards Scouts 3"
 	landing
 	repeat
 	to offer
-		not "Black Beards Valkyries Cohort: active"
+		not "Black Beards Scouts 3: active"
+		random < 10
 	to complete
 		never
 	npc save
@@ -440,7 +435,7 @@ mission "Ancient Travelers' Company 15"
 		personality uninterested
 		system Orbona
 		fleet
-			cargo 3
+			cargo 4
 			names "civilian"
 			variant
 				"Enforcer" 3
@@ -461,7 +456,7 @@ mission "Ancient Travelers' Company 16"
 		personality uninterested
 		system Wezen
 		fleet
-			cargo 3
+			cargo 4
 			names "civilian"
 			variant
 				"Dromedary" 2
@@ -601,12 +596,12 @@ mission "Intelligence Big Fleet 1"
 				"Cruiser (Republic Intelligence)"
 				"Frigate (Mark II)" 2
 
-mission "Intelligence Big Fleet 1"
+mission "Intelligence Big Fleet 2"
 	invisible
 	landing
 	repeat
 	to offer
-		not "Intelligence Big Fleet 1: active"
+		not "Intelligence Big Fleet 2: active"
 	to complete
 		never
 	npc save
@@ -900,7 +895,7 @@ mission "Assembly Fleet 2"
 	landing
 	repeat
 	to offer
-		not "Assembly Fleet 1: active"
+		not "Assembly Fleet 2: active"
 		random < 15
 	to complete
 		never

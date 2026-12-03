@@ -1,14 +1,3 @@
-# Copyright (c) 2014 by Michael Zahniser
-#
-# Endless Sky is free software: you can redistribute it and/or modify it under the
-# terms of the GNU General Public License as published by the Free Software
-# Foundation, either version 3 of the License, or (at your option) any later version.
-#
-# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
-# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
-
 mission "Bounty Black Beards (Small)"
 	name "Wanted Black Beards' small ship near <system>"
 	description "A small pirate ship part of the Black Beards gang named the <npc> has been attacking merchants near the <system> system. Destroy it and return to <planet> by <day> for payment (<payment>)."
@@ -154,3 +143,4 @@ mission "Bounty Black Beards (Capital)"
 	on complete
 		payment 450000
 		dialog phrase "generic bounty hunting payment dialog"
+		"Hunted Black Beards" ++

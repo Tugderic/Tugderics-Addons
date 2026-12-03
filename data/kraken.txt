@@ -1,13 +1,3 @@
-# Copyright (c) 2014 by Michael Zahniser
-#
-# Endless Sky is free software: you can redistribute it and/or modify it under the
-# terms of the GNU General Public License as published by the Free Software
-# Foundation, either version 3 of the License, or (at your option) any later version.
-#
-# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
-# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
 ship "Kraken"
 	sprite "ship/kraken"
 	thumbnail "thumbnail/kraken"
@@ -19,22 +9,21 @@ ship "Kraken"
 		"required crew" 184
 		"bunks" 270
 		"mass" 3400
-		"drag" 18.7
+		"drag" 33.7
 		"heat dissipation" .3
 		"fuel capacity" 1200
 		"cargo space" 180
-		"outfit space" 1240
+		"outfit space" 1220
 		"weapon capacity" 465
-		"engine capacity" 260
-		"self destruct" .30
+		"engine capacity" 230
 		weapon
 			"blast radius" 190
 			"shield damage" 3400
 			"hull damage" 1400
 			"hit force" 3200
 	outfits
+		`"Basrem" Atomic Thruster`
 		`"Biroo" Atomic Steering`
-		`"Biroo" Atomic Thruster`
 		`"Bufaer" Atomic Steering`
 		`"Bufaer" Atomic Thruster`
 		"Bullfrog Anti-Missile" 2
@@ -55,7 +44,7 @@ ship "Kraken"
 		"Plasma Turret" 2
 		"S-270 Regenerator"
 		"S-970 Regenerator" 2
-		"Security Station"
+		"Security Station" 4
 		"Tactical Scanner"
 		"Typhoon Launcher" 4
 		"Typhoon Storage Tube" 2
@@ -63,9 +52,9 @@ ship "Kraken"
 
 	gun -13.5 -129 "Electron Beam"
 	gun 13.5 -129 "Electron Beam"
-	gun -22 -105 "Digger Mining Beam"
+	gun -22 -105 "Electron Beam"
 	gun 21 -106 "Electron Beam"
-	gun -22 -28 "Electron Beam"
+	gun -22 -28 "Digger Mining Beam"
 	gun 21 -30.5 "Digger Mining Beam"
 	gun -43 -27 "Typhoon Launcher"
 	gun 41 -27 "Typhoon Launcher"
@@ -91,4 +80,4 @@ ship "Kraken"
 	explode "medium explosion" 48
 	explode "large explosion" 32
 	"final explode" "final explosion large"
-	description "Multiple ships were melted together, creating this monstruosity."
+	description "Multiple ships were fused together, creating this monstruosity."

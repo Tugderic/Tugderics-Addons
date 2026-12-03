@@ -1,13 +1,3 @@
-# Copyright (c) 2014 by Michael Zahniser
-#
-# Endless Sky is free software: you can redistribute it and/or modify it under the
-# terms of the GNU General Public License as published by the Free Software
-# Foundation, either version 3 of the License, or (at your option) any later version.
-#
-# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
-# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-# PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
 ship "Osprey" "Osprey (Overheated Plasma)"
 	outfits
 		"Overheated Plasma Cannon" 4
@@ -51,11 +41,11 @@ ship "Firebird" "Firebird (Energy Cannon)"
 		"X3700 Ion Thruster"
 		"X3200 Ion Steering"
 		"Hyperdrive"
-	gun -27 -28 "Energy Cannon"
-	gun 27 -28 "Energy Cannon"
+	gun -27 -28 "(TA) Energy Cannon"
+	gun 27 -28 "(TA) Energy Cannon"
 	gun -38 -13 "Sidewinder Missile Launcher"
 	gun 38 -13 "Sidewinder Missile Launcher"
-	turret 0 -38 "Energy Cannon Turret"
+	turret 0 -38 "(TA) Energy Cannon Turret"
 	turret 0 3 "Heavy Anti-Missile Turret"
 
 ship "Leviathan" "Leviathan (Energy Cannon)"
@@ -74,12 +64,12 @@ ship "Leviathan" "Leviathan (Energy Cannon)"
 		"X3700 Ion Thruster"
 		"X4200 Ion Steering"
 		"Hyperdrive"
-	gun -37.5 -31.5 "Energy Cannon"
-	gun 37.5 -31.5 "Energy Cannon"
+	gun -37.5 -31.5 "(TA) Energy Cannon"
+	gun 37.5 -31.5 "(TA) Energy Cannon"
 	gun -49 -19.5 "Torpedo Launcher"
 	gun 49 -19.5 "Torpedo Launcher"
-	turret -14 -10 "Energy Cannon Turret"
-	turret 14 -10 "Energy Cannon Turret"
+	turret -14 -10 "(TA) Energy Cannon Turret"
+	turret 14 -10 "(TA) Energy Cannon Turret"
 	turret -25.5 12.5 "Heavy Anti-Missile Turret"
 	turret 25.5 12.5 "Heavy Anti-Missile Turret"
 
@@ -135,9 +125,6 @@ ship "Combat Drone" "Combat Drone (Truthseekers)"
 		Supercapacitor
 		"X1050 Ion Engines"
 		"nGVF-AA Fuel Cell"
-	gun 0 -34 "Typhoon Pod"
-	gun -13.5 -6.5 "Sidewinder Missile Pod"
-	gun 13.5 -6.5 "Sidewinder Missile Pod"
 
 ship "Frigate" "Frigate (Truthseekers)"
 	outfits
@@ -434,9 +421,9 @@ ship "Protector" "Protector (Korath Killer)"
 
 ship "Vanguard" "Vanguard (Korath Killer)"
 	outfits
-		"Firelight Missile" 160
+		"Firelight Missile" 150
 		"Firelight Missile Bank" 7
-		"Firelight Storage Rack" 2
+		"Firelight Storage Rack" 1
 		"Generator (Candle Class)"
 		Hyperdrive
 		"Large Heat Shunt"
